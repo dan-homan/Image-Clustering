@@ -177,6 +177,6 @@ This set of commands are all issued from the `example_project` directory.   Step
 
    After running this operation to make sensible cross-identifications, we quit the window and are asked if we want to save the results.    Here is the final verison:
 
-   <img src="./images_for_readme/Distance_v_Time_Final.png" alt="Distance_v_Time_Final" style="zoom:50%;" />
+   <img src="./images_for_readme/Distance_v_Time_Final_plot.png" alt="Distance_v_Time_Final_plot" style="zoom:50%;" />
 
 ## 
