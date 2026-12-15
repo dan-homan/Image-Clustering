@@ -1,0 +1,187 @@
+# Processing data for source: 1150+812
+# Using clean components to create the full cc file.
+# Working on 1997_06_01, 1997.4141
+# No correction for core position applied
+# Beam size from header: 0.71 x 0.69 mas at 45.13 deg
+# I noise estimate: 0.219 mJy/beam
+# Working on 1999_07_26, 1999.5633
+# No correction for core position applied
+# Beam size from header: 1.07 x 0.58 mas at -42.52 deg
+# I noise estimate: 1.659 mJy/beam
+# Working on 2000_06_15, 2000.4531
+# No correction for core position applied
+# Beam size from header: 1.05 x 0.57 mas at -36.03 deg
+# I noise estimate: 0.516 mJy/beam
+# Working on 2002_06_15, 2002.4517
+# No correction for core position applied
+# Beam size from header: 0.75 x 0.59 mas at -78.06 deg
+# I noise estimate: 0.259 mJy/beam
+# Working on 2003_05_09, 2003.3498
+# No correction for core position applied
+# Beam size from header: 0.73 x 0.67 mas at 79.35 deg
+# I noise estimate: 0.318 mJy/beam
+# Working on 2004_08_19, 2004.6311
+# No correction for core position applied
+# Beam size from header: 1.07 x 0.57 mas at -47.37 deg
+# I noise estimate: 0.518 mJy/beam
+# Working on 2004_10_18, 2004.7953
+# No correction for core position applied
+# Beam size from header: 0.76 x 0.64 mas at -54.16 deg
+# I noise estimate: 0.345 mJy/beam
+# Working on 2005_05_26, 2005.3977
+# No correction for core position applied
+# Beam size from header: 0.69 x 0.63 mas at 79.65 deg
+# I noise estimate: 0.268 mJy/beam
+# Working on 2005_09_23, 2005.7262
+# No correction for core position applied
+# Beam size from header: 0.73 x 0.67 mas at -63.22 deg
+# I noise estimate: 0.294 mJy/beam
+# Working on 2005_11_17, 2005.8768
+# No correction for core position applied
+# Beam size from header: 0.74 x 0.59 mas at 21.36 deg
+# I noise estimate: 0.333 mJy/beam
+# Working on 2006_06_15, 2006.4517
+# No correction for core position applied
+# Beam size from header: 0.74 x 0.66 mas at 10.73 deg
+# I noise estimate: 0.525 mJy/beam
+# Working on 2007_06_03, 2007.4182
+# No correction for core position applied
+# Beam size from header: 0.69 x 0.67 mas at -34.92 deg
+# I noise estimate: 0.327 mJy/beam
+# Working on 2008_09_12, 2008.6968
+# No correction for core position applied
+# Beam size from header: 0.78 x 0.67 mas at 34.04 deg
+# I noise estimate: 0.269 mJy/beam
+# Working on 2009_12_17, 2009.9589
+# No correction for core position applied
+# Beam size from header: 0.87 x 0.60 mas at 43.89 deg
+# I noise estimate: 0.222 mJy/beam
+# Working on 2010_06_27, 2010.4846
+# No correction for core position applied
+# Beam size from header: 0.83 x 0.61 mas at 43.55 deg
+# I noise estimate: 0.323 mJy/beam
+# Working on 2010_09_17, 2010.7091
+# No correction for core position applied
+# Beam size from header: 0.69 x 0.65 mas at 23.91 deg
+# I noise estimate: 0.194 mJy/beam
+# Working on 2010_12_18, 2010.961
+# No correction for core position applied
+# Beam size from header: 1.26 x 0.64 mas at -15.64 deg
+# I noise estimate: 0.571 mJy/beam
+# Working on 2011_07_15, 2011.5332
+# No correction for core position applied
+# Beam size from header: 0.72 x 0.63 mas at -84.73 deg
+# I noise estimate: 0.357 mJy/beam
+# Working on 2012_06_25, 2012.4805
+# No correction for core position applied
+# Beam size from header: 0.66 x 0.63 mas at 60.45 deg
+# I noise estimate: 0.106 mJy/beam
+# Working on 2012_11_28, 2012.9076
+# No correction for core position applied
+# Beam size from header: 0.70 x 0.66 mas at -55.05 deg
+# I noise estimate: 0.151 mJy/beam
+# Working on 2013_07_22, 2013.5537
+# No correction for core position applied
+# Beam size from header: 0.76 x 0.69 mas at -35.04 deg
+# I noise estimate: 0.182 mJy/beam
+# Working on 2013_12_15, 2013.9535
+# No correction for core position applied
+# Beam size from header: 0.78 x 0.75 mas at -18.89 deg
+# I noise estimate: 0.074 mJy/beam
+# Working on 2015_01_18, 2015.0459
+# No correction for core position applied
+# Beam size from header: 0.78 x 0.69 mas at 21.81 deg
+# I noise estimate: 0.264 mJy/beam
+# Working on 2015_11_25, 2015.8973
+# No correction for core position applied
+# Beam size from header: 0.68 x 0.66 mas at 17.78 deg
+# I noise estimate: 0.076 mJy/beam
+# Working on 2016_08_09, 2016.6037
+# No correction for core position applied
+# Beam size from header: 0.66 x 0.62 mas at 43.51 deg
+# I noise estimate: 0.066 mJy/beam
+# Working on 2017_05_25, 2017.3949
+# No correction for core position applied
+# Beam size from header: 0.71 x 0.70 mas at -37.51 deg
+# I noise estimate: 0.141 mJy/beam
+# Working on 2017_11_18, 2017.8795
+# No correction for core position applied
+# Beam size from header: 0.86 x 0.76 mas at -66.74 deg
+# I noise estimate: 0.149 mJy/beam
+# Working on 2018_07_08, 2018.5147
+# No correction for core position applied
+# Beam size from header: 0.66 x 0.63 mas at -82.63 deg
+# I noise estimate: 0.126 mJy/beam
+# Working on 2019_01_19, 2019.0486
+# No correction for core position applied
+# Beam size from header: 0.69 x 0.64 mas at -76.37 deg
+# I noise estimate: 0.135 mJy/beam
+# Working on 2019_06_29, 2019.4894
+# No correction for core position applied
+# Beam size from header: 0.75 x 0.69 mas at 18.33 deg
+# I noise estimate: 0.318 mJy/beam
+# Working on 2019_12_31, 2019.9959
+# No correction for core position applied
+# Beam size from header: 0.71 x 0.64 mas at -6.74 deg
+# I noise estimate: 0.148 mJy/beam
+# Working on 2020_06_08, 2020.4339
+# No correction for core position applied
+# Beam size from header: 0.69 x 0.66 mas at -59.91 deg
+# I noise estimate: 0.121 mJy/beam
+# Working on 2021_01_11, 2021.0281
+# No correction for core position applied
+# Beam size from header: 0.71 x 0.66 mas at 54.64 deg
+# I noise estimate: 0.143 mJy/beam
+# Working on 2021_09_13, 2021.6988
+# No correction for core position applied
+# Beam size from header: 0.73 x 0.68 mas at -76.81 deg
+# I noise estimate: 0.179 mJy/beam
+# Working on 2022_02_24, 2022.1478
+# No correction for core position applied
+# Beam size from header: 0.68 x 0.59 mas at -57.09 deg
+# I noise estimate: 0.196 mJy/beam
+# Working on 2022_09_29, 2022.742
+# No correction for core position applied
+# Beam size from header: 0.67 x 0.57 mas at -80.75 deg
+# I noise estimate: 0.217 mJy/beam
+# Working on 2023_07_01, 2023.4949
+# No correction for core position applied
+# Beam size from header: 0.80 x 0.65 mas at -18.30 deg
+# I noise estimate: 0.118 mJy/beam
+# Working on 2024_01_28, 2024.0726
+# No correction for core position applied
+# Beam size from header: 0.81 x 0.70 mas at -37.88 deg
+# I noise estimate: 0.113 mJy/beam
+# Working on 2024_06_02, 2024.4175
+# No correction for core position applied
+# Beam size from header: 0.77 x 0.67 mas at -20.94 deg
+# I noise estimate: 0.130 mJy/beam
+# Working on 2024_12_27, 2024.987
+# No correction for core position applied
+# Beam size from header: 0.70 x 0.59 mas at -21.89 deg
+# I noise estimate: 0.162 mJy/beam
+# Working on 2025_08_31, 2025.6632
+# No correction for core position applied
+# Beam size from header: 0.68 x 0.61 mas at -72.31 deg
+# I noise estimate: 0.187 mJy/beam
+# Working on 2026_02_01, 2026.0849
+# No correction for core position applied
+# Beam size from header: 0.90 x 0.80 mas at -54.80 deg
+# I noise estimate: 0.156 mJy/beam
+# Working on 2026_05_10, 2026.3532
+# No correction for core position applied
+# Beam size from header: 0.64 x 0.60 mas at -39.68 deg
+# I noise estimate: 0.113 mJy/beam
+# Found 16288 comps in total.
+#       16288 with > 0.0 Jy at image locations > 5.0 sigma!
+
+CC Values: (epoch, x, y, stokes, flux, size_x, size_y, group, label)
+
+[(1997.4141,  0.        ,  0.        , 'i', 3.58961e-01, 0., 0., 0., -1)
+ (1997.4141,  0.09999975,  0.09999975, 'i', 1.62081e-01, 0., 0., 0., -1)
+ (1997.4141, -0.20000027, -0.09999991, 'i', 8.07763e-02, 0., 0., 0., -1)
+ ...
+ (2026.3532,  1.49999143, -5.59999896, 'i', 6.19266e-06, 0., 0., 0., -1)
+ (2026.3532,  2.99998656, -6.10000242, 'i', 5.91939e-06, 0., 0., 0., -1)
+ (2026.3532,  1.60001516, -2.6999899 , 'i', 5.89580e-06, 0., 0., 0., -1)]
+# Saved: ./full_ccfiles/1150+812u.full.iqu_cc.1994.00-2200.00.npz

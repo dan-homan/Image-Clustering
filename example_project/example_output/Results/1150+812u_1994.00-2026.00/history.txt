@@ -1,0 +1,291 @@
+#--------------------------------------------------
+python ../src/find_clusters.py 1150+812 --root_data_dir . --band u --results_dir ./Results/ --ccfile_dir ./full_ccfiles/ --cpus 20 --SigmaCut 7 --min_epoch 1994.0 --max_epoch 2026.0 --maxGap 2.0 --coreIDMethod JetEnd --max_clusters 16 --complex 3 --make_plots --show_results
+# find_clusters.py run on 2026-12-15 10:35:37
+# find_clusters.py version: 2026_12_15b
+# cluster_code.py version: 2026-12-15b
+# Including data from epochs:
+#  1997.4141, 1999.5633, 2000.4531, 2002.4517, 2003.3498, 2004.6311, 2004.7953,
+#  2005.3977, 2005.7262, 2005.8768, 2006.4517, 2007.4182, 2008.6968, 2009.9589,
+#  2010.4846, 2010.7091, 2010.9610, 2011.5332, 2012.4805, 2012.9076, 2013.5537,
+#  2013.9535, 2015.0459, 2015.8973, 2016.6037, 2017.3949, 2017.8795, 2018.5147,
+#  2019.0486, 2019.4894, 2019.9959, 2020.4339, 2021.0281, 2021.6988, 2022.1478,
+#  2022.7420, 2023.4949, 2024.0726, 2024.4175, 2024.9870, 2025.6632
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.1997.41-1997.41.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.1999.56-2004.63.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.1999.56-2005.40.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.1999.56-2005.88.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2000.45-2006.45.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2002.45-2007.42.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2003.35-2008.70.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2004.63-2009.96.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2004.80-2010.48.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2005.40-2010.71.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2005.73-2010.96.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2005.88-2011.53.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2006.45-2012.48.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2007.42-2012.91.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2008.70-2013.55.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2009.96-2013.95.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2010.48-2015.05.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2010.71-2015.90.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2010.96-2016.60.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2011.53-2017.39.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2012.48-2017.88.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2012.91-2018.51.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2013.55-2019.05.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2013.95-2019.49.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2015.05-2020.00.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2015.90-2020.43.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2016.60-2021.03.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2017.39-2021.70.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2017.88-2022.15.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2018.51-2022.74.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2019.05-2023.49.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2019.49-2024.07.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2020.00-2024.42.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2020.43-2024.99.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2021.03-2025.66.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2022.15-2025.66.
+# Calculated results for ./Results/1150+812u_1994.00-2026.00/cluster_fits/1150+812u.2023.49-2025.66.
+# Estimated Nclusters for each window based on BIC* values using --complex 3.00
+# Rebuilt per-epoch cluster tables of all 37 windows with cluster_code.py 2026-12-15b; 0 cluster_fits file(s) updated
+# No previous Ncluster values provided, using bic* calculated values:
+#   [  6,   4,   5,   5,   5,   6,   6,   6,   6,   7, 
+#      6,   6,   6,   6,   6,   6,   6,   6,   6,   8, 
+#     10,  10,  10,   8,   7,   9,   8,   7,   7,   7, 
+#      8,   8,   8,   8,   8,   8,   8 ]
+# No previous cross-IDs provided, all Cross-IDs made automatically
+# Saved current results to ./Results/1150+812u_1994.00-2026.00/1150+812u.1994.00-2026.00.*.*
+#--------------------------------------------------
+python ../src/find_clusters.py 1150+812 --root_data_dir . --band u --results_dir ./Results/ --ccfile_dir ./full_ccfiles/ --cpus 20 --SigmaCut 7 --min_epoch 1994.0 --max_epoch 2026.0 --maxGap 2.0 --coreIDMethod JetEnd --max_clusters 16 --complex 2 --make_plots --show_results
+# find_clusters.py run on 2026-12-15 10:57:41
+# find_clusters.py version: 2026_12_15b
+# cluster_code.py version: 2026-12-15b
+# Recalculated Nwin values based on command line arguments differing from config file.
+# Recalculated cross-ID results based on command line arguments differing from config file.
+# Estimated Nclusters for each window based on BIC* values using --complex 2.00
+# Rebuilt per-epoch cluster tables of all 37 windows with cluster_code.py 2026-12-15b; 0 cluster_fits file(s) updated
+# No previous Ncluster values provided, using bic* calculated values:
+#   [  5,   4,   4,   4,   5,   5,   5,   6,   6,   6, 
+#      5,   5,   5,   5,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   6,   6,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   7,   7,   6,   6,   6 ]
+# No previous cross-IDs provided, all Cross-IDs made automatically
+# Kept the previous core in 0 epoch(s) where it differed from the automatic core; 30 epoch(s) could not be matched
+# Backed up previous results to ./Results/1150+812u_1994.00-2026.00/backups/backup_001_*.*
+# Saved current results to ./Results/1150+812u_1994.00-2026.00/1150+812u.1994.00-2026.00.*.*
+#--------------------------------------------------
+python ../src/find_clusters.py 1150+812 --root_data_dir . --band u --results_dir ./Results/ --ccfile_dir ./full_ccfiles/ --cpus 20 --SigmaCut 7 --min_epoch 1994.0 --max_epoch 2026.0 --maxGap 2.0 --coreIDMethod JetEnd --max_clusters 16 --complex 2 --make_plots --editN
+# find_clusters.py run on 2026-12-15 10:59:54
+# find_clusters.py version: 2026_12_15b
+# cluster_code.py version: 2026-12-15b
+# Estimated Nclusters for each window based on BIC* values using --complex 2.00
+# Rebuilt per-epoch cluster tables of all 37 windows with cluster_code.py 2026-12-15b; 0 cluster_fits file(s) updated
+# Getting N cluster values and labels from ./Results/1150+812u_1994.00-2026.00/1150+812u.1994.00-2026.00.merged_win_results.csv
+# Ncluster values from previous run:
+#   [  5,   4,   4,   4,   5,   5,   5,   6,   6,   6, 
+#      5,   5,   5,   5,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   6,   6,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   7,   7,   6,   6,   6 ]
+# Updated N_win values from interactive editing:
+#   [  5,   5,   5,   5,   5,   5,   6,   6,   6,   6, 
+#      5,   5,   5,   5,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   6,   6,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   7,   7,   7,   7,   7 ]
+# Invalidated previous cross-IDs for window 1 from 1999.56 to 2004.63.
+# Invalidated previous cross-IDs for window 2 from 1999.56 to 2005.40.
+# Invalidated previous cross-IDs for window 3 from 1999.56 to 2005.88.
+# Invalidated previous cross-IDs for window 6 from 2003.35 to 2008.70.
+# Invalidated previous cross-IDs for window 34 from 2021.03 to 2025.66.
+# Invalidated previous cross-IDs for window 35 from 2022.15 to 2025.66.
+# Invalidated previous cross-IDs for window 36 from 2023.49 to 2025.66.
+# Cross-IDs only automatically updated where needed. Starting max_unused_label = 23 from previous labels
+#  --> Cross-ID updates may not be possible or may be inconsistent in the modified epochs, please check manually.
+# Backed up previous results to ./Results/1150+812u_1994.00-2026.00/backups/backup_002_*.*
+# Saved current results to ./Results/1150+812u_1994.00-2026.00/1150+812u.1994.00-2026.00.*.*
+#--------------------------------------------------
+python ../src/find_clusters.py 1150+812 --root_data_dir . --band u --results_dir ./Results/ --ccfile_dir ./full_ccfiles/ --cpus 20 --SigmaCut 7 --min_epoch 1994.0 --max_epoch 2026.0 --maxGap 2.0 --coreIDMethod JetEnd --max_clusters 16 --complex 2 --make_plots --show_results
+# find_clusters.py run on 2026-12-15 11:43:55
+# find_clusters.py version: 2026_12_15b
+# cluster_code.py version: 2026-12-15b
+# Estimated Nclusters for each window based on BIC* values using --complex 2.00
+# Rebuilt per-epoch cluster tables of all 37 windows with cluster_code.py 2026-12-15b; 0 cluster_fits file(s) updated
+# Getting N cluster values and labels from ./Results/1150+812u_1994.00-2026.00/1150+812u.1994.00-2026.00.merged_win_results.csv
+# Ncluster values from previous run:
+#   [  5,   5,   5,   5,   5,   5,   6,   6,   6,   6, 
+#      5,   5,   5,   5,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   6,   6,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   7,   7,   7,   7,   7 ]
+# All cross-IDs for all windows already assigned, no updates needed...
+# Re-ID cluster 23 in epoch 1999.5633 to 1
+# Re-ID cluster 23 in epoch 2000.4531 to 1
+# Re-ID cluster 23 in epoch 2002.4517 to 1
+# Re-ID cluster 27 in epoch 2003.3498 to 1
+# Re-ID cluster 28 in epoch 2004.6311 to 1
+# Re-ID cluster 9 in epoch 2004.7953 to 1
+# Re-ID cluster 9 in epoch 2005.3977 to 1
+# Re-ID cluster 9 in epoch 2005.7262 to 1
+# Re-ID cluster 9 in epoch 2005.8768 to 1
+# Re-ID cluster 9 in epoch 2006.4517 to 1
+# Re-ID cluster 9 in epoch 2007.4182 to 1
+# Set cluster 1 as robust=True
+# Re-ID cluster 24 in epoch 1999.5633 to 2
+# Re-ID cluster 24 in epoch 2000.4531 to 2
+# Re-ID cluster 24 in epoch 2002.4517 to 2
+# Re-ID cluster 24 in epoch 2003.3498 to 2
+# Re-ID cluster 24 in epoch 2004.6311 to 2
+# Re-ID cluster 10 in epoch 2004.7953 to 2
+# Re-ID cluster 10 in epoch 2005.3977 to 2
+# Re-ID cluster 12 in epoch 2005.8768 to 2
+# Re-ID cluster 12 in epoch 2006.4517 to 2
+# Re-ID cluster 12 in epoch 2007.4182 to 2
+# Re-ID cluster 10 in epoch 2005.7262 to 2
+# Set cluster 2 as robust=True
+# Re-ID cluster 11 in epoch 2004.7953 to 25
+# Re-ID cluster 11 in epoch 2005.3977 to 25
+# Re-ID cluster 11 in epoch 2005.7262 to 25
+# Re-ID cluster 13 in epoch 2005.8768 to 25
+# Re-ID cluster 13 in epoch 2006.4517 to 25
+# Re-ID cluster 13 in epoch 2007.4182 to 25
+# Re-ID cluster 21 in epoch 2021.0281 to 17
+# Re-ID cluster 21 in epoch 2021.6988 to 17
+# Re-ID cluster 21 in epoch 2022.1478 to 17
+# Re-ID cluster 21 in epoch 2022.742 to 17
+# Re-ID cluster 21 in epoch 2023.4949 to 17
+# Re-ID cluster 21 in epoch 2024.0726 to 17
+# Re-ID cluster 21 in epoch 2024.4175 to 17
+# Re-ID cluster 21 in epoch 2024.987 to 17
+# Re-ID cluster 21 in epoch 2025.6632 to 17
+# Re-ID cluster 26 in epoch 1999.5633 to 4
+# Re-ID cluster 26 in epoch 2000.4531 to 4
+# Re-ID cluster 26 in epoch 2002.4517 to 4
+# Re-ID cluster 26 in epoch 2003.3498 to 4
+# Re-ID cluster 26 in epoch 2004.6311 to 4
+# Re-ID cluster 7 in epoch 2004.7953 to 4
+# Re-ID cluster 7 in epoch 2005.3977 to 4
+# Re-ID cluster 29 in epoch 2005.7262 to 4
+# Re-ID cluster 14 in epoch 2005.8768 to 4
+# Re-ID cluster 14 in epoch 2006.4517 to 4
+# Re-ID cluster 14 in epoch 2007.4182 to 4
+# Re-ID cluster 18 in epoch 2008.6968 to 4
+# Re-ID cluster 18 in epoch 2009.9589 to 4
+# Re-ID cluster 18 in epoch 2010.4846 to 4
+# Re-ID cluster 18 in epoch 2010.7091 to 4
+# Re-ID cluster 18 in epoch 2010.961 to 4
+# Re-ID cluster 18 in epoch 2011.5332 to 4
+# Re-ID cluster 18 in epoch 2012.4805 to 4
+# Re-ID cluster 18 in epoch 2012.9076 to 4
+# Re-ID cluster 18 in epoch 2013.5537 to 4
+# Re-ID cluster 18 in epoch 2013.9535 to 4
+# Re-ID cluster 18 in epoch 2015.0459 to 4
+# Re-ID cluster 18 in epoch 2015.8973 to 4
+# Re-ID cluster 18 in epoch 2016.6037 to 4
+# Re-ID cluster 18 in epoch 2017.3949 to 4
+# Re-ID cluster 18 in epoch 2017.8795 to 4
+# Re-ID cluster 18 in epoch 2018.5147 to 4
+# Re-ID cluster 18 in epoch 2019.0486 to 4
+# Re-ID cluster 18 in epoch 2019.4894 to 4
+# Re-ID cluster 18 in epoch 2019.9959 to 4
+# Re-ID cluster 18 in epoch 2020.4339 to 4
+# Re-ID cluster 18 in epoch 2021.0281 to 4
+# Re-ID cluster 18 in epoch 2021.6988 to 4
+# Re-ID cluster 18 in epoch 2022.1478 to 4
+# Re-ID cluster 18 in epoch 2022.742 to 4
+# Re-ID cluster 18 in epoch 2023.4949 to 4
+# Re-ID cluster 18 in epoch 2024.0726 to 4
+# Re-ID cluster 18 in epoch 2024.4175 to 4
+# Re-ID cluster 18 in epoch 2024.987 to 4
+# Re-ID cluster 18 in epoch 2025.6632 to 4
+# Set cluster 4 as robust=True
+# Re-ID cluster 31 in epoch 2024.0726 to 19
+# Re-ID cluster 32 in epoch 2024.0726 to 20
+# Re-ID cluster 30 in epoch 2005.7262 to 15
+# Set cluster 15 as robust=True
+# Backed up previous results to ./Results/1150+812u_1994.00-2026.00/backups/backup_003_*.*
+# Saved current results to ./Results/1150+812u_1994.00-2026.00/1150+812u.1994.00-2026.00.*.*
+#--------------------------------------------------
+python ../src/find_clusters.py 1150+812 --root_data_dir . --band u --results_dir ./Results/ --ccfile_dir ./full_ccfiles/ --cpus 20 --SigmaCut 7 --min_epoch 1994.0 --max_epoch 2026.0 --maxGap 2.0 --coreIDMethod JetEnd --max_clusters 16 --complex 2 --make_plots --show_results
+# find_clusters.py run on 2026-12-15 12:39:05
+# find_clusters.py version: 2026_12_15b
+# cluster_code.py version: 2026-12-15b
+# Estimated Nclusters for each window based on BIC* values using --complex 2.00
+# Rebuilt per-epoch cluster tables of all 37 windows with cluster_code.py 2026-12-15b; 0 cluster_fits file(s) updated
+# Getting N cluster values and labels from ./Results/1150+812u_1994.00-2026.00/1150+812u.1994.00-2026.00.merged_win_results.csv
+# Ncluster values from previous run:
+#   [  5,   5,   5,   5,   5,   5,   6,   6,   6,   6, 
+#      5,   5,   5,   5,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   6,   6,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   7,   7,   7,   7,   7 ]
+# All cross-IDs for all windows already assigned, no updates needed...
+# Re-ID cluster 23 in epoch 1999.5633 to 1
+# Re-ID cluster 23 in epoch 2000.4531 to 1
+# Re-ID cluster 23 in epoch 2002.4517 to 1
+# Re-ID cluster 27 in epoch 2003.3498 to 1
+# Re-ID cluster 28 in epoch 2004.6311 to 1
+# Re-ID cluster 9 in epoch 2004.7953 to 1
+# Re-ID cluster 9 in epoch 2005.3977 to 1
+# Re-ID cluster 9 in epoch 2005.7262 to 1
+# Re-ID cluster 9 in epoch 2005.8768 to 1
+# Re-ID cluster 9 in epoch 2006.4517 to 1
+# Re-ID cluster 9 in epoch 2007.4182 to 1
+# Set cluster 1 as robust=True
+# Re-ID cluster 24 in epoch 1999.5633 to 2
+# Re-ID cluster 24 in epoch 2000.4531 to 2
+# Re-ID cluster 24 in epoch 2002.4517 to 2
+# Re-ID cluster 24 in epoch 2003.3498 to 2
+# Re-ID cluster 24 in epoch 2004.6311 to 2
+# Re-ID cluster 10 in epoch 2004.7953 to 2
+# Re-ID cluster 10 in epoch 2005.3977 to 2
+# Re-ID cluster 10 in epoch 2005.7262 to 2
+# Re-ID cluster 12 in epoch 2005.8768 to 2
+# Re-ID cluster 12 in epoch 2006.4517 to 2
+# Re-ID cluster 12 in epoch 2007.4182 to 2
+# Set cluster 2 as robust=True
+# Re-ID cluster 11 in epoch 2004.7953 to 25
+# Re-ID cluster 11 in epoch 2005.3977 to 25
+# Re-ID cluster 11 in epoch 2005.7262 to 25
+# Re-ID cluster 13 in epoch 2005.8768 to 25
+# Re-ID cluster 13 in epoch 2006.4517 to 25
+# Re-ID cluster 13 in epoch 2007.4182 to 25
+# Re-ID cluster 21 in epoch 2021.0281 to 17
+# Re-ID cluster 21 in epoch 2021.6988 to 17
+# Re-ID cluster 21 in epoch 2022.1478 to 17
+# Re-ID cluster 21 in epoch 2022.742 to 17
+# Re-ID cluster 21 in epoch 2023.4949 to 17
+# Re-ID cluster 21 in epoch 2024.0726 to 17
+# Re-ID cluster 21 in epoch 2024.4175 to 17
+# Re-ID cluster 21 in epoch 2024.987 to 17
+# Re-ID cluster 21 in epoch 2025.6632 to 17
+# Re-ID cluster 14 in epoch 2005.8768 to 18
+# Re-ID cluster 14 in epoch 2006.4517 to 18
+# Re-ID cluster 14 in epoch 2007.4182 to 18
+# Re-ID cluster 29 in epoch 2005.7262 to 18
+# Re-ID cluster 7 in epoch 2004.7953 to 18
+# Re-ID cluster 7 in epoch 2005.3977 to 18
+# Re-ID cluster 26 in epoch 1999.5633 to 18
+# Re-ID cluster 26 in epoch 2000.4531 to 18
+# Re-ID cluster 26 in epoch 2002.4517 to 18
+# Re-ID cluster 26 in epoch 2003.3498 to 18
+# Re-ID cluster 26 in epoch 2004.6311 to 18
+# Re-ID cluster 30 in epoch 2005.7262 to 15
+# Set cluster 15 as robust=True
+# Re-ID cluster 31 in epoch 2024.0726 to 19
+# Re-ID cluster 32 in epoch 2024.0726 to 20
+# Backed up previous results to ./Results/1150+812u_1994.00-2026.00/backups/backup_003_*.*
+# Saved current results to ./Results/1150+812u_1994.00-2026.00/1150+812u.1994.00-2026.00.*.*
+#--------------------------------------------------
+python ../src/find_clusters.py 1150+812 --root_data_dir . --band u --results_dir ./Results/ --ccfile_dir ./full_ccfiles/ --cpus 20 --SigmaCut 7 --min_epoch 1994.0 --max_epoch 2026.0 --maxGap 2.0 --coreIDMethod JetEnd --max_clusters 16 --complex 2 --make_plots --show_results
+# find_clusters.py run on 2026-12-15 12:45:47
+# find_clusters.py version: 2026_12_15b
+# cluster_code.py version: 2026-12-15b
+# Estimated Nclusters for each window based on BIC* values using --complex 2.00
+# Rebuilt per-epoch cluster tables of all 37 windows with cluster_code.py 2026-12-15b; 0 cluster_fits file(s) updated
+# Getting N cluster values and labels from ./Results/1150+812u_1994.00-2026.00/1150+812u.1994.00-2026.00.merged_win_results.csv
+# Ncluster values from previous run:
+#   [  5,   5,   5,   5,   5,   5,   6,   6,   6,   6, 
+#      5,   5,   5,   5,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   6,   6,   6,   6,   6,   6,   6,   6, 
+#      6,   6,   7,   7,   7,   7,   7 ]
+# All cross-IDs for all windows already assigned, no updates needed...
+# Backed up previous results to ./Results/1150+812u_1994.00-2026.00/backups/backup_004_*.*
+# Saved current results to ./Results/1150+812u_1994.00-2026.00/1150+812u.1994.00-2026.00.*.*
