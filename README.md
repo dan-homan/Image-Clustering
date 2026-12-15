@@ -3,9 +3,9 @@ Code for clustering astronomical images which change over time, developed for Ve
 
 #### Note on Generative AI
 
-Most of this code-base was written by human developers over the course of several years as this idea because a reality; however, as generative AI tools became more reliable, the authors used them for code completion and some interactive code generation in small snippets.  In the months leading up to this release, generative AI has been used more frequently in agentic mode to update the code and documentation as guided by the human developers.  In all cases the results were checked carefully by the human authors.   
+Most of this code-base was written by human developers over the course of several years as this idea became a reality; however, as generative AI tools became more reliable, the authors used them for code completion and interactive code generation in some places.  In the months leading up to this release, generative AI, specifically Claude Code, has also been used in agentic mode to directly update the code and documentation as guided by the human developers.  In all cases the results were checked carefully by the human authors.   
 
-*Note that the interactive, web-based "[Clustering Review](https://github.com/dan-homan/Clustering_Review)" software project, designed to simplify review/editing of clustering results was coded entirely by Claude Code, as guided by the human developer, see below.*
+*Note that the interactive, web-based "[Clustering Review](https://github.com/dan-homan/Clustering_Review)" software project, designed to simplify review/editing of clustering results within the [MOJAVE](https://www.cv.nrao.edu/MOJAVE/) program, was coded entirely by Claude Code, as guided by the human developer.*
 
 ## Project Structure
 
