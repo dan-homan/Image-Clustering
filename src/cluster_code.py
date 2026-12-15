@@ -5893,9 +5893,28 @@ def update_clusterIDs(cl_epoch_df, event_key, run_history=None):
             return
 
         #
+        # 'robust' is a property of the whole cluster, so re-ID'd points take the
+        #   value of the cluster they join rather than keeping their old one.
+        #   --> if new_ID is not in use yet, take the value of the first selected point
+        #   --> the core is always robust
+        #   --> points set aside as ID=999 are not robust, unless 999 already is
+        #
+        def cluster_robust(cID, default):
+            ID_mask = (cl_epoch_df['clusterID'] == cID)
+            return bool(cl_epoch_df[ID_mask]['robust'].iloc[0]) if np.any(ID_mask) else default
+
+        overlap_robust = cluster_robust(999, False)
+        if new_ID == 0:
+            new_robust = True
+        elif new_ID == 999:
+            new_robust = overlap_robust
+        else:
+            new_robust = cluster_robust(new_ID, bool(cl_epoch_df[cl_epoch_df['select']]['robust'].iloc[0]))
+        old_robust = cl_epoch_df['robust'].copy()
+
+        #
         # if new_ID indicates a core
         #
-        overlap_flag=False
         overlap_flag=False
         for index, row in cl_epoch_df.iterrows():
             if row['select']:
@@ -5942,6 +5961,14 @@ def update_clusterIDs(cl_epoch_df, event_key, run_history=None):
             run_history.append("#   --> Recomputed positions relative to the core in each epoch\n")
         else:
             print(f"Selected comps set to ID = {new_ID}")
+
+        # Apply the robust values chosen above to all epochs of the affected clusters
+        cl_epoch_df.loc[cl_epoch_df['clusterID'] == new_ID, 'robust'] = new_robust
+        if overlap_flag:
+            cl_epoch_df.loc[cl_epoch_df['clusterID'] == 999, 'robust'] = overlap_robust
+        if np.any((cl_epoch_df['robust'] != old_robust) & (cl_epoch_df['clusterID'] == new_ID)):
+            print(f"Cluster {new_ID} has robust={new_robust} in all epochs, use 'r' to change")
+            run_history.append("# Set cluster {0} as robust={1} to match all epochs after re-ID\n".format(new_ID, new_robust))
 
         if overlap_flag:
             print("Overlapping IDs in the same epochs are set to ID=999")
