@@ -1,12 +1,6 @@
 # Image-Clustering
 Code for clustering astronomical images which change over time, developed for Very Long Baseline Interferometry applications.  The code defaults to clustering CLEAN components, but can be adapted to work on image pixels instead.
 
-#### Note on Generative AI
-
-Most of this code-base was written by human developers over the course of several years as this idea became a reality; however, as generative AI tools became more reliable, the authors used them for code completion and interactive code generation in some places.  In the months leading up to this release, generative AI, specifically Claude Code, has also been used in agentic mode to directly update the code and documentation as guided by the human developers.  In all cases the results were checked carefully by the human authors.   
-
-*Note that the interactive, web-based "[Clustering Review](https://github.com/dan-homan/Clustering_Review)" software project, designed to simplify review/editing of clustering results within the [MOJAVE](https://www.cv.nrao.edu/MOJAVE/) program, was coded entirely by Claude Code, as guided by the human developer.*
-
 ## Project Structure
 
 | Directory                        | File               | Description                                                  |
@@ -179,4 +173,8 @@ This set of commands are all issued from the `example_project` directory.   Step
 
    <img src="./images_for_readme/Distance_v_Time_Final_plot.png" alt="Distance_v_Time_Final_plot" style="zoom:50%;" />
 
-## 
+## Note on Generative AI
+
+Most of this code-base was written by human developers over the course of several years as this idea became a reality; however, as generative AI tools became more reliable, the authors used them initially for code completion and interactive code generation in some places.  In the months leading up to this release, generative AI, specifically [Claude Code](https://claude.com/product/claude-code), has also been used in agentic mode to directly update, modify, and extend the code and documentation as guided and checked by the human developers.  
+
+*Note that the interactive, web-based "[Clustering Review](https://github.com/dan-homan/Clustering_Review)" software project, designed to simplify review/editing of clustering results within the [MOJAVE](https://www.cv.nrao.edu/MOJAVE/) program, was coded entirely by Claude Code guided by the human developer.*
