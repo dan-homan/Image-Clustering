@@ -14,6 +14,14 @@ See the License for the specific language governing permissions and
 limitations under the License.
 --------------------------------------------------------------------------
 
+2026-12-16:
+ - cluster_code.py: the fit to each window of epochs for N clusters again starts from the
+   core positions found for N-1 clusters.  These offsets simply register the images between
+   epoch more precisely than not having them; they do not fix the core cluster location which is
+   still found and updated automatically.  This had been lost by accident when manual core
+   selection (--set_core) was added, and it can change the fitted clusters.  Fits that use
+   manually selected core positions are not affected.
+
 2026-12-15b:
  - First public release
 

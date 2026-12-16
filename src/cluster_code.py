@@ -22,7 +22,7 @@
 #  epochs and over time
 #
 
-CCVERS = "2026-12-15b"
+CCVERS = "2026-12-16"
 
 def setup_cluster_code():
     global CCVERS
@@ -2512,13 +2512,19 @@ def test_cluster_num(source, band, ccdata, ep_info,
         #  --> Also reset starting cluster property guess if we are doing 
         #      a different number of clusters than minimum
         if nclusters > min_clusters:
-            input_core_pos = np.copy(test_run['core_pos'])
+            start_core_pos = np.copy(test_run['core_pos'])
             start_guess = np.array([], dtype = cluster_datatype)
+        else:
+            start_core_pos = None
+        # ... but manually selected core positions (already trimmed to this window 
+        #     of epochs) are used for every number of clusters if they were provided
+        if core_pos is not None:
+            start_core_pos = core_pos
         #
         if ClusterType == 'GMM':
             test_run1 = Find_Moving_Clusters(source, band, test_data, nclusters, ClusterType="KMeans", 
                                            EGauss=EGauss, print_info=print_info, 
-                                           input_core_pos = core_pos, print_diag=print_diag,
+                                           input_core_pos = start_core_pos, print_diag=print_diag,
                                            CoreIDMethod=CoreIDMethod, epoch_info=test_epochs,
                                            JetDir=JetDir,
                                            Fit_Accel=Fit_Accel,
@@ -2538,7 +2544,7 @@ def test_cluster_num(source, band, ccdata, ep_info,
         else:    
             test_run = Find_Moving_Clusters(source, band, test_data, nclusters, ClusterType=ClusterType, 
                                            EGauss=EGauss, print_info=print_info, 
-                                           input_core_pos = core_pos, print_diag=print_diag,
+                                           input_core_pos = start_core_pos, print_diag=print_diag,
                                            CoreIDMethod=CoreIDMethod, epoch_info=test_epochs,
                                            JetDir=JetDir,
                                            RefEpochType=RefEpochType,
