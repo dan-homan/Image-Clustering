@@ -114,7 +114,7 @@ This set of commands are all issued from the `example_project` directory.   Step
    Arrow keys [up/down] change the number of clusters,  [right/left] changes which epoch window we are working on.   Press "Q" or otherwise quit the window when you are done, and the script will ask you to approve the change in the cluster number in each epoch window, e.g.
 
    ```
-   Previous Ncluster values found:[5 4 4 4 5 5 5 6 6 6 5 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 7 7 6 6 6]
+   Previous Ncluster values found:[5 4 4 4 5 5 6 6 6 6 5 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 7 7 6 6 6]
    [1997.4141 2002.4517 2003.3498 2004.6311 2004.7953 2005.3977 2005.7262
     2005.8768 2006.4517 2007.4182 2008.6968 2009.9589 2010.4846 2010.7091
     2010.961  2011.5332 2012.4805 2012.9076 2013.5537 2013.9535 2015.0459
@@ -122,7 +122,7 @@ This set of commands are all issued from the `example_project` directory.   Step
     2019.9959 2020.4339 2021.0281 2021.6988 2022.1478 2022.742  2023.4949
     2024.0726 2024.4175]
    Original N_win:
-   [5 4 4 4 5 5 5 6 6 6 5 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 7 7 6 6 6]
+   [5 4 4 4 5 5 6 6 6 6 5 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 7 7 6 6 6]
    Edited N_win:
    [5 5 5 5 5 5 6 6 6 6 5 5 5 5 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 7 7 7 7 7]
    Keep edited values? [Y]/n: 
