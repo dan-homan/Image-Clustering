@@ -14,6 +14,12 @@ See the License for the specific language governing permissions and
 limitations under the License.
 --------------------------------------------------------------------------
 
+2026-12-17:
+ - cluster_code.py: a window of epochs can no longer get two clusters with the same label,
+   in particular two cores (label 0).  This could happen on a rerun that keeps labels from
+   previous results, when the new fit for a window chose a different cluster as its core;
+   the next run then stopped with "Multiple epoch match to previous results, check data".
+
 2026-12-16:
  - cluster_code.py: the fit to each window of epochs for N clusters again starts from the
    core positions found for N-1 clusters.  These offsets simply register the images between

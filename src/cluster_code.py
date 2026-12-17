@@ -22,7 +22,7 @@
 #  epochs and over time
 #
 
-CCVERS = "2026-12-16"
+CCVERS = "2026-12-17"
 
 def setup_cluster_code():
     global CCVERS
@@ -5532,9 +5532,11 @@ def cluster_window_matching(ccdata, epoch_info, root_data_dir,
         print("Assigning cross-IDs for Window {0} at {2}, Nclusters = {1}".format(0, N_win[0], win_info['median_epoch'][0]))   
         for j in reversed(range(0,N_win[0])):
             if labels_win[0,j] == 1000:
-                if j == 0:
-                    labels_win[0,0] = 0  # core always gets label 0
-                elif agreements[j] == 1:
+                # a label already used in this window (e.g. 0 kept from previous results
+                #   for another cluster) must not be given again: two clusters would share it
+                if j == 0 and 0 not in labels_win[0]:
+                    labels_win[0,0] = 0  # core gets label 0
+                elif agreements[j] == 1 and labels_win[1][np.argmin(metric_array,axis=0)[j]] not in labels_win[0]:
                     if print_diag:
                         print("-- Assigning cross-ID {0} to cluster {1} in window 0 based on agreement with window 1".format(labels_win[1][np.argmin(metric_array,axis=0)[j]], j))
                     labels_win[0,j] = labels_win[1][np.argmin(metric_array,axis=0)[j]]
@@ -5568,9 +5570,9 @@ def cluster_window_matching(ccdata, epoch_info, root_data_dir,
         for j in reversed(range(0,N_win[i+1])):
             if labels_win[i+1][j] != 1000:
                 continue  # already assigned from previous results
-            elif j == 0:
-                labels_win[i+1][0] = 0 
-            elif agreements[j] == 1:
+            elif j == 0 and 0 not in labels_win[i+1]:
+                labels_win[i+1][0] = 0  # core gets label 0, unless already used in this window
+            elif agreements[j] == 1 and labels_win[i][np.argmin(metric_array,axis=0)[j]] not in labels_win[i+1]:
                 if print_diag:
                     print("-- Assigning cross-ID {0} to cluster {1} in window {2} based on agreement".format(labels_win[i][np.argmin(metric_array,axis=0)[j]], j, i+1))
                 labels_win[i+1][j] = labels_win[i][np.argmin(metric_array,axis=0)[j]]
@@ -5589,7 +5591,7 @@ def cluster_window_matching(ccdata, epoch_info, root_data_dir,
                 else:
                     agreements2 = np.zeros(N_win[i+1])
                 #
-                if agreements2[j] == 1:
+                if agreements2[j] == 1 and labels_win[i-1][np.argmin(metric_array2,axis=0)[j]] not in labels_win[i+1]:
                     if print_diag:
                         print("-- Assigning cross-ID from window {0} to cluster {1} in window {2} based on 2-window agreement".format(i-1, j, i+1))
                     labels_win[i+1][j] = labels_win[i-1][np.argmin(metric_array2,axis=0)[j]]
